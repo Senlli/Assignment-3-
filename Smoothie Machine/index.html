@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smoothie Machine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Build Your Smoothie 🍓🥭</h1>
+
+    <form id="smoothie-form">
+
+        <!-- Name -->
+        <label>
+            Your Name:
+            <input type="text" id="customer-name" placeholder="Enter your name" required>
+        </label>
+
+        <!-- Size -->
+        <label>
+            Size:
+            <select id="size" required>
+                <option value="" disabled selected style="color: gray;">Choose a size</option>
+                <option value="Small">Small ($3)</option>
+                <option value="Medium">Medium ($4)</option>
+                <option value="Large">Large ($5)</option>
+            </select>
+        </label>
+
+        <!-- flavours -->
+        <fieldset>
+            <legend>Choose flavours:</legend>
+            <span id="flavour-info" style="color: gray">1 flavour included, +$1 per extra flavour</span>
+            <label><input type="checkbox" value="Kiwi"> Kiwi</label>
+            <label><input type="checkbox" value="Strawberries"> Strawberries</label>
+            <label><input type="checkbox" value="Banana"> Banana</label>
+            <label><input type="checkbox" value="Mango"> Mango</label>
+            <label><input type="checkbox" value="Blueberries"> Blueberries</label>
+        </fieldset>
+
+        <!-- Types of Milk -->
+        <fieldset>
+            <legend>Choose Milk:</legend>
+            <label><input type="radio" name= "Milk" value="Regular Milk"> Regular Milk</label>
+            <label><input type="radio" name= "Milk" value="Almond Milk"> Almond Milk</label>
+            <label><input type="radio" name= "Milk" value="Soy Milk"> Soy Milk</label>
+            <label><input type="radio" name= "Milk" value="Coconut Milk"> Coconut Milk</label>
+            <label><input type="radio" name= "Milk" value="Oat Milk"> Oat Milk</label>
+        </fieldset>
+
+        <!-- Toppings -->
+        <fieldset>
+            <legend>Choose Toppings (optional):</legend>
+            <span id="topping-info" style="color: gray">+$0.5 per topping</span>
+            <label><input type="checkbox" value="Caramel Drizzle"> Caramel Drizzle </label>
+            <label><input type="checkbox" value="Chocolate Chips"> Chocolate Chips </label>
+            <label><input type="checkbox" value="Nuts"> Nuts </label>
+            <label><input type="checkbox" value="Mini Marshmallows "> Mini Marshmallows </label>
+        </fieldset>
+
+        <!-- Sweetener -->
+        <fieldset>
+            <legend>Sweetener:</legend>
+            <label><input type="radio" name="sweetener" value="No Sugar" > No Sugar</label>
+            <label><input type="radio" name="sweetener" value="Minimum"> Minimum</label>
+            <label><input type="radio" name="sweetener" value="30%"> 30%</label>
+            <label><input type="radio" name="sweetener" value="50%"> 50%</label>
+            <label><input type="radio" name="sweetener" value="80%"> 80%</label>
+            <label><input type="radio" name="sweetener" value="100%"> 100%</label>
+            <label><input type="radio" name="sweetener" value="Honey"> Honey</label>
+        </fieldset>
+
+        <button type="submit" id="order-btn">Order Smoothie</button>
+        <audio id="submit" src="clean.mp3"></audio>
+    </form>
+
+    <div id="order-summary"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
